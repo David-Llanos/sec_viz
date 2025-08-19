@@ -1,0 +1,11 @@
+# Ignore Python cache, data exports, and system files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+*.csv
+*.xlsx
+*.tmp
+.DS_Store
+.env
